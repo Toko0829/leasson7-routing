@@ -1,0 +1,12 @@
+<h2>Home</h2>
+
+<div
+  *ngIf="weekendDenied"
+  style="padding: 12px; border: 1px solid #f0c36d; margin: 12px 0"
+>
+  Weekend Party is not available right now. Come back on Saturday/Sunday (or use
+  bypass=true).
+</div>
+
+<button (click)="goTodos()">Todo</button>
+<button (click)="goWeekend()" style="margin-left: 8px">Weekend</button>

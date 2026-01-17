@@ -1,0 +1,20 @@
+<header
+  style="
+    display: flex;
+    gap: 16px;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+  "
+>
+  <a
+    routerLink="/home"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    Home
+  </a>
+
+  <a routerLink="/todos" routerLinkActive="active">Todos</a>
+
+  <a routerLink="/weekend-party" routerLinkActive="active">Weekend Party</a>
+</header>

@@ -1,0 +1,9 @@
+<h2>Todo details</h2>
+
+<ng-container *ngIf="todo$ | async as todo; else loading">
+  <p><b>ID:</b> {{ todo.id }}</p>
+  <p><b>Title:</b> {{ todo.title }}</p>
+  <p><b>Completed:</b> {{ todo.completed }}</p>
+</ng-container>
+
+<ng-template #loading>Loading...</ng-template>
